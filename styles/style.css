@@ -1,0 +1,300 @@
+
+#content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    text-align: center;
+}
+
+#content p {
+    margin: 20px 0;
+}
+
+body{
+    background-color: lightgray;
+}
+
+.center {
+    text-align: center;
+}
+
+*{
+    font-family: 'Oswald', sans-serif;
+}
+ 
+ #status{
+     font-style: italic;
+     height:32px;
+ }
+ 
+ .result {
+    position: relative;
+    height: 175px;
+    width: 100px;
+    float:left;
+    background-color: white;
+    border:1px solid black;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.5);
+    padding:5px;
+    margin-left:10px;
+    margin-bottom:10px;
+}
+
+.result img {
+    position: absolute;
+    left: 5px;
+    bottom: 5px;
+    display: block;
+}
+
+.result span{
+    font-size:14px;
+    font-weight:bold;
+    display:block;
+    order: -1;
+}
+
+.result audio{
+    width: 130px;
+}
+
+.results-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Center content horizontally */
+    gap: 16px; /* Adjust the gap as needed */
+}
+
+button{
+    display : inline-block;
+    cursor : pointer;
+    border-style : solid;
+    border-width : 1px;
+    border-radius : 50px;
+    padding : 10px 18px;
+    box-shadow : 0 1px 4px rgba(0,0,0,.6);
+    font-size : 11.5pt;
+    font-weight : bold;
+    color : #fff;
+    text-shadow : 0 1px 3px rgba(0,0,0,.4);
+    font-family : sans-serif;
+    text-decoration : none;
+}
+
+button.cardinals{
+    border-color: black;
+      background: #97233F;
+}
+
+button.falcons{
+    border-color: black;
+    background: #A71930;
+}
+
+button.ravens{
+    border-color: black;
+    background: #241773;
+}
+
+button.bills{
+    border-color: black;
+    background: #00338D;
+}
+
+button.panthers{
+    border-color: black;
+    background: #0085CA;
+}
+
+button.bears{
+    border-color: black;
+    background: #0B162A;
+}
+
+button.bengals{
+    border-color: black;
+    background: #FB4F14;
+}
+
+button.browns{
+    border-color: black;
+    background: #311D00;
+}
+
+button.cowboys{
+    border-color: black;
+    background: #003594;
+}
+
+button.broncos{
+    border-color: black;
+    background: #FB4F14;
+}
+
+button.lions{
+    border-color: black;
+    background: #0076B6;
+}
+
+button.packers{
+    border-color: black;
+    background: #203731;
+}
+
+button.texans{
+    border-color: black;
+    background: #03202F;
+}
+
+button.colts{
+    border-color: black;
+    background: #002C5F;
+}
+
+button.jaguars{
+    border-color: black;
+    background: #006778;
+}
+
+button.chiefs{
+    border-color: black;
+    background: #E31837;
+}
+
+button.raiders{
+    border-color: black;
+    background: #000000;
+}
+
+button.chargers{
+    border-color: black;
+    background: #0080C6;
+}
+
+button.rams{
+    border-color: black;
+    background: #003594;
+}
+
+button.dolphins{
+    border-color: black;
+    background: #008E97;
+}
+
+button.vikings{
+    border-color: black;
+    background: #4F2683;
+}
+
+button.patriots{
+    border-color: black;
+    background: #002244;
+}
+
+button.saints{
+    border-color: black;
+    background: #D3BC8D;
+}
+
+button.giants{
+    border-color: black;
+    background: #0B2265;
+}
+
+button.jets{
+    border-color: black;
+    background: #125740;
+}
+
+button.eagles{
+    border-color: black;
+    background: #004C54;
+}
+
+button.steelers{
+    border-color: black;
+    background: #FFB612;
+}
+
+button.niners{
+    border-color: black;
+    background: #B3995D;
+}
+
+button.seahawks{
+    border-color: black;
+    background: #002244;
+}
+
+button.buccaneers{
+    border-color: black;
+    background: #D50A0A;
+}
+
+button.titans{
+    border-color: black;
+    background: #4B92DB;
+}
+
+button.commanders{
+    border-color: black;
+    background: #5A1414;
+}
+
+button:hover{
+    background: gray;
+}
+
+button:active{
+    background: gray;
+    box-shadow : 0 0 6px rgba(0,0,0,.6);
+}
+
+button:focus {outline:0;}
+
+.widgets{
+    margin-top: 1em;
+    margin-bottom:1em;
+}
+
+#searchterm{
+    padding: 10px;
+    border: 2px solid lightgray;
+    border-radius: 20px;
+    outline: none;
+    width: 300px;
+    transition: width 0.3s;
+}
+
+.maxresult{
+    padding: 10px;
+    min-width: 50px;
+    border: 2px solid lightgray;
+    border-radius: 20px;
+    outline: none;
+    transition: min-width 0.3s;
+}
+
+.gif-image{
+    width: 100px;
+    height: 125px;
+    margin-bottom: 10px;
+}
+
+.title-box{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 2px solid lightgray;
+    padding-right: 21px;
+}
+
+.border{
+    border: 10px solid black;
+}
+
+#prev, #next{
+    margin: 5px;
+}
+
+
